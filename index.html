@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+
+    <!-- START SCREEN -->
+    <div id="start-screen" class="screen active">
+      <div class="star-cluster" aria-hidden="true">
+        <span class="star s1">✦</span>
+        <span class="star s2">✦</span>
+        <span class="star s3">✦</span>
+        <span class="star s4">·</span>
+        <span class="star s5">·</span>
+      </div>
+      <div class="logo" aria-hidden="true">🚀</div>
+      <h1>Space Quiz</h1>
+      <p class="tagline">10 questions. How well do you know the cosmos?</p>
+      <button id="start-btn" class="btn btn-primary">Begin Mission</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-screen" class="screen">
+      <header class="quiz-header">
+        <span id="question-counter" class="counter">Question 1 of 10</span>
+        <span id="score-display" class="score">Score: 0</span>
+      </header>
+
+      <div class="progress-bar" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <div class="question-card">
+        <p id="question-text" class="question-text">Loading…</p>
+        <div id="options-container" class="options-container"></div>
+      </div>
+
+      <p id="feedback-text" class="feedback-text" aria-live="polite"></p>
+
+      <button id="next-btn" class="btn btn-primary hidden">Next Question →</button>
+    </div>
+
+    <!-- RESULTS SCREEN -->
+    <div id="results-screen" class="screen">
+      <div class="result-icon" id="result-icon" aria-hidden="true">🏆</div>
+      <h2 id="result-heading">Mission Complete!</h2>
+      <p id="result-score" class="result-score"></p>
+      <p id="result-message" class="result-message"></p>
+      <div id="result-breakdown" class="result-breakdown"></div>
+      <button id="restart-btn" class="btn btn-primary">Retry Mission</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
